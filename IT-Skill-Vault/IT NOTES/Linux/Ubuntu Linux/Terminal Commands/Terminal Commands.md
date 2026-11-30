@@ -23,17 +23,20 @@
 ****
 ### File Directory Commands
 
-| Command | Description                                           | Syntax                      | Example Command            |
-| ------- | ----------------------------------------------------- | --------------------------- | -------------------------- |
-| `ls`    | Lists the files and folders inside a directory.       | `ls [options] [directory]`  | `ls -l`                    |
-| `cd`    | Changes your current directory (folder).              | `cd <directory>`            | `cd Documents`             |
-| `mkdir` | Creates a new directory (folder).                     | `mkdir <directory>`         | `mkdir Projects`           |
-| `cp`    | Copies a file or folder from one location to another. | `cp <source> <destination>` | `cp file.txt Documents/`   |
-| `mv`    | Moves or renames a file or folder.                    | `mv <source> <destination>` | `mv report.txt Documents/` |
-| `rm`    | Deletes a file or folder.                             | `rm <file>`                 | `rm notes.txt`             |
-| `grep`  | Searches for text in a file or command output.        | `grep <pattern> <file>`     | `grep "error" log.txt`     |
-| `cat`   | Displays the contents of a text file.                 | `cat <file>`                | `cat notes.txt`            |
-| `pwd`   | Display your current directory                        | `pwd`                       | `pwd`                      |
+| Command | Description                                           | Syntax                      | Example Command               |
+| ------- | ----------------------------------------------------- | --------------------------- | ----------------------------- |
+| `ls`    | Lists the files and folders inside a directory.       | `ls [options] [directory]`  | `ls -l`                       |
+| `cd`    | Changes your current directory (folder).              | `cd <directory>`            | `cd Documents`                |
+| `mkdir` | Creates a new directory (folder).                     | `mkdir <directory>`         | `mkdir Projects`              |
+| `cp`    | Copies a file or folder from one location to another. | `cp <source> <destination>` | `cp file.txt Documents/`      |
+| `mv`    | Moves or renames a file or folder.                    | `mv <source> <destination>` | `mv report.txt Documents/`    |
+| `rm`    | Deletes a file or folder.                             | `rm <file>`                 | `rm notes.txt`                |
+| `grep`  | Searches for text in a file or command output.        | `grep <pattern> <file>`     | `grep "error" log.txt`        |
+| `cat`   | Displays the contents of a text file.                 | `cat <file>`                | `cat notes.txt`               |
+| `pwd`   | Display your current directory                        | `pwd`                       | `pwd`                         |
+| `tail`  | Display the latest line of the text file.             | `tail <path/file>`          | `tail /var/log/errorLogs.txt` |
+
+**Note:** You need to add `sudo` command if the file is from root user.
 
 **Additional Option Used in File directory**:
 - `-l` it display the file size, permission, ownership, date of creation, and more
@@ -41,6 +44,8 @@
 - `>` - redirect, its use when you place or replace a text in a file
 - `>>` - append, its use when you add a text to specific file.
 - `-r` - recursive, it is paired with `rm` to delete a specific directory and everything inside of it.
+- `-n <number>` - you can add this to specify the number of lines that display on the terminal.
+- `-f` - to display the outputs in real-time.
 
 **Syntax that encountered in File directory**
 - `ls -l` - to see all the details of the file or folder

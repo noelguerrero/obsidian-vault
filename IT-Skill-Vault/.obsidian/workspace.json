@@ -4,38 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "f6c7f9d3afd06809",
+        "id": "99f000a4a835ab6b",
         "type": "tabs",
         "children": [
           {
-            "id": "c038e30f88b6f064",
+            "id": "56faa6a44e263f24",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/2.4 Basic Server Administration.md",
+                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.4 Basic Server Administration"
+              "title": "2.3 Linux Servers and Clients"
             }
           },
           {
-            "id": "2fcfbfa3465faa1c",
+            "id": "c64b423f5fa4b260",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COURSES/NETWORKING/Network Commands On Windows.md",
+                "file": "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Network Commands On Windows"
+              "title": "Terminal Commands"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "babc8d1b83e605c8",
@@ -186,11 +186,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "c038e30f88b6f064",
+  "active": "c64b423f5fa4b260",
   "lastOpenFiles": [
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/2.4 Basic Server Administration.md",
     "COURSES/NETWORKING/Network Commands On Windows.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/2.4 Basic Server Administration.md",
     "IT NOTES/Windows/Net Commands.md",
     "IT NOTES/Windows/Windows File Folder Notes.md",
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
