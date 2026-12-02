@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "56faa6a44e263f24",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2.3 Linux Servers and Clients"
-            }
-          },
-          {
             "id": "c64b423f5fa4b260",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
+                "file": "Thinkpad-x280/Ubuntu 24.04.5.1/Readme.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Terminal Commands"
+              "title": "Readme"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -188,51 +173,51 @@
   },
   "active": "c64b423f5fa4b260",
   "lastOpenFiles": [
+    "PROJECTS/SIEM Lab Using Splunk/Command Dictonary/Splunk installation.md",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/Lab Achitectures.md",
+    "PROJECTS/SIEM Lab Using Splunk/Activity Log.md",
+    "PROJECTS/SIEM Lab Using Splunk/Readme.md",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/lab-Images",
+    "PROJECTS/SIEM Lab Using Splunk/Resources",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/lab-Images/Pasted image 20261202123206.png",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities",
+    "PROJECTS/SIEM Lab Using Splunk/Command Dictonary",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/SIEM Server/Phase 1 - Splunk Installation/Problem and Troubleshoot.md",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/SIEM Server/Phase 1 - Splunk Installation/Splunk Enterprise Installation Manual.md",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/SIEM Server/Readme.md",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/SIEM Server/Phase 1 - Splunk Installation",
+    "PROJECTS/SIEM Lab/SIEM Server/Splunk Set up.md",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/Malware Generator",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/Client",
+    "PROJECTS/SIEM Lab Using Splunk/Project Entities/SIEM Server",
+    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
+    "PROJECTS/SIEM Lab Using Splunk",
+    "PROJECTS",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients.md",
     "COURSES/NETWORKING/Network Commands On Windows.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/2.4 Basic Server Administration.md",
     "IT NOTES/Windows/Net Commands.md",
     "IT NOTES/Windows/Windows File Folder Notes.md",
-    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
     "IT NOTES/Linux/Ubuntu Linux/Tools/Nmap.md",
-    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands",
-    "IT NOTES/Linux/Ubuntu Linux/Tools",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121180754.png",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121171957.png",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.2 Working in the Linux Shell.md",
     "IT NOTES/Linux/Ubuntu Linux/Other Notes.md",
     "Thinkpad-x280/Ubuntu 24.04.5.1/Readme.md",
     "Untitled.md",
-    "Thinkpad-x280/Ubuntu 24.04.5.1",
-    "Thinkpad-x280",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261119202741.png",
     "IT NOTES/Linux/Ubuntu Linux/ubuntu-img-notes/Pasted image 20261119212342.png",
     "IT NOTES/Linux/Ubuntu Linux/ubuntu-img-notes/Pasted image 20261119212500.png",
-    "IT NOTES/Linux/Ubuntu Linux/ubuntu-img-notes",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261119195633.png",
     "Testing.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261113155716.png",
     "COURSES/IT TECHNICIAN/Windows/Windows Tools and solution/The Problems and the Solutions.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.1 Linux Basics.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img",
     "Pasted image 20261112114558.png",
     "Pasted image 20261112111000.png",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M1 Windows Operating System/1.4 Windows Security.md",
-    "IT NOTES/Linux/Ubuntu Linux",
-    "IT NOTES/Linux",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M1 Windows Operating System/m1 img/Pasted image 20261030211845.png",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M1 Windows Operating System/1.3 Windows Configuration and Monitoring.md",
     "IT NOTES/Windows/File System Commands.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M1 Windows Operating System/1.2 Windows Architecture and Operations.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Win Fun 3 Img",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Windows Updates.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Windows Security.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Volume Shadow Copy Service.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Virus & Threat protection.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Introduction.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Firewall & Network Protection.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/Device Security.md",
-    "COURSES/CYBERSECURITY/THM CYBER SEC/Pre Security/Windows Fundamentals/Windows Fundamental 3/BitLocker.md"
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M1 Windows Operating System/1.2 Windows Architecture and Operations.md"
   ]
 }
