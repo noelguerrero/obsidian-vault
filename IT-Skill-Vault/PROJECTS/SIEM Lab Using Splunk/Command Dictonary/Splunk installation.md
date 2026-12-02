@@ -68,6 +68,25 @@ Stop Splunk as the dedicated `splunk` Linux user.
 sudo -u splunk /opt/splunk/bin/splunk stop
 ```
 
+****
+
+To start and stop splunk.
+
+```
+sudo splunk /opt/splunk/bin/splunk start
+```
+
+```
+sudo splunk /opt/splunk/bin/splunk stop
+```
+
+****
+To see the status of the splunk lunux user.
+
+```
+sudo splunk /opt/splunk/bin/splunk status
+```
+
 ---
 
 Configure Splunk to start automatically through systemd. Stop Splunk  
