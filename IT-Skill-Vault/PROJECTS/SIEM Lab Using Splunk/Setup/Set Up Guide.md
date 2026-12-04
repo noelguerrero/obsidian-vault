@@ -1,4 +1,8 @@
 
+Note: For the set up follow this sequence.
+- Splunk SIEM Server - Ubuntu VM
+- Client - Windows 10 VM
+- Attacker - Kali Linux VM
 ****
 ### **Laboratory Architecture and System Roles**
 
@@ -37,3 +41,5 @@ SOC LABORATORY
 	│   └── Attacker Machine
 	│       └── Security Simulation Tools
 ```
+
+****

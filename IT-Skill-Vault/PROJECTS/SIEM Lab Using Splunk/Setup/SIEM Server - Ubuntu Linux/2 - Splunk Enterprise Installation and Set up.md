@@ -1,30 +1,5 @@
-## ThinkPad X280 --- Ubuntu 24.04.5 LTS
 
-**Project:** SIEM Lab Project  
-**Phase:** 1 --- Splunk Enterprise installation and initial access  
-**Installed version:** Splunk Enterprise 10.6.2.5  
-**Package:** `splunk-10.6.2.5-b07ce3b48d58-linux-amd64.deb`  
-**Installation directory:** `/opt/splunk`  
-**Splunk Linux account:** `splunk`  
-**Web interface:** [http://localhost:8000](http://localhost:8000)
-
-> Scope: This manual records the installation and initial access steps  
-> performed in this lab. It does not claim that Windows log forwarding,  
-> index configuration, or detection engineering are complete.
-
----
-
-Computer Lenovo ThinkPad X280  
-Host operating system Ubuntu Linux 24.04.5 LTS  
-Splunk deployment Installed directly on Ubuntu host  
-Splunk version 10.6.2.5  
-Package architecture Linux amd64  
-Install location `/opt/splunk`
-
-Splunk was installed on the Ubuntu host rather than inside a VM. This  
-keeps the SIEM service separate from the Windows 10 and Kali Linux  
-virtual machines planned for later lab phases.
-
+****
 ## 1. Download the installer
 
 Download the Linux 64-bit Debian package (`.deb`) from the official  
