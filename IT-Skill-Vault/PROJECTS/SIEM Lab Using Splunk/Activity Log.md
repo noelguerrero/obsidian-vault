@@ -17,3 +17,9 @@
 - Document the Splunk Universal Forwarder Set up.
 - Document the Sysmon Set up.
 - Document the set up of the kali linux vm
+
+****
+**Dec 8, 2026**
+- Doing Process creation discovery
+- Doing Failed authentication discovery
+- Document progress
