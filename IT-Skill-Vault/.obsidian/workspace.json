@@ -8,35 +8,34 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7fcc13326dd1cf2e",
+            "id": "46422712bcafc027",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/SIEM Lab Using Splunk/Readme.md",
+                "file": "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk installation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Readme"
+              "title": "Splunk installation"
             }
           },
           {
-            "id": "a76d26778cec7f71",
+            "id": "d35f50ed46b3a1ae",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/2 - Splunk Enterprise Installation and Set up.md",
+                "file": "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk Query.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2 - Splunk Enterprise Installation and Set up"
+              "title": "Splunk Query"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -186,52 +185,52 @@
       "bases:Create new base": false
     }
   },
-  "active": "d622f5d1c7efcae8",
+  "active": "46422712bcafc027",
   "lastOpenFiles": [
-    "PROJECTS/SIEM Lab Using Splunk/Readme.md",
-    "PROJECTS/SIEM Lab Using Splunk/Documents",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Set Up Guide.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/3 -  Splunk SIEM Configuration.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/Problem and Troubleshoot.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/SIEM Server Notes.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/2 - Splunk Enterprise Installation and Set up.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/1 - Ubuntu VM Set up.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Client - Windows 10/1- Windows 10 Client Setup.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Client - Windows 10/Window 10 VM.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Attacker - Kali Linux/1 - Kali Linux VM Set up.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Attacker - Kali Linux/Attacker VM Notes.md",
-    "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk Commands.md",
-    "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk installation.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk Query.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/Notes/Common Windows Event IDs Encountered by SOC Analysts.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/Notes",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/1. Process Execution Monitoring.md",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/experiment-image/Pasted image 20261208222740.png",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/2. Failed Login Detection Using Splunk.md",
     "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Useful Commands in the Splunk Universal Configuration.md",
-    "PROJECTS/SIEM Lab Using Splunk/Activity Log.md",
-    "PROJECTS/SIEM Lab Using Splunk/Command Dictonary/Splunk SPL Query References.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Client - Windows 10/3 - Sysmon Set up.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Client - Windows 10/2 - Set up Splunk Universal Forwarder.md",
+    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/System Management.md",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/lab-Images/Pasted image 20261202123206.png",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/experiment-image",
+    "PROJECTS/SIEM Lab Using Splunk/Resources/experiment-image/Pasted image 20261208203821.png",
+    "COURSES/CYBERSECURITY/BLUE TEAM FUNDAMENTALS by HackerSploit/Introduction To Blue Team Operations.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/SIEM Lab Experiment Roadmap.md",
+    "COURSES/CYBERSECURITY/BLUE TEAM FUNDAMENTALS by HackerSploit/Wazuh/Installing & Configuring Wazuh.md",
+    "COURSES/CYBERSECURITY/BLUE TEAM FUNDAMENTALS by HackerSploit/Wazuh/Introduction to Wazuh.md",
+    "COURSES/CYBERSECURITY/BLUE TEAM FUNDAMENTALS by HackerSploit/Wazuh/Threat Detection and Response.md",
+    "COURSES/CYBERSECURITY/BLUE TEAM FUNDAMENTALS by HackerSploit/Wazuh/Wazuh Commands.md",
     "COURSES/CYBERSECURITY/PROJECT NOTES/Basic Home Lab by MyDFIR/Basic Home Lab by MyDFIR.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup",
+    "COURSES/CYBERSECURITY/PROJECTS/SOC Automation Project/Notes.md",
+    "COURSES/CYBERSECURITY/PROJECTS/SOC Automation Project/Goals & Progress Logs.md",
+    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/File Directory Command.md",
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Network Command.md",
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
-    "Thinkpad-x280/Ubuntu 24.04.5.1/Readme.md",
-    "PROJECTS/SIEM Lab Using Splunk/Resources/lab-Images",
-    "PROJECTS/SIEM Lab Using Splunk/Resources",
-    "PROJECTS/SIEM Lab Using Splunk/Resources/lab-Images/Pasted image 20261202123206.png",
-    "PROJECTS/SIEM Lab Using Splunk/Project Entities",
-    "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux/1 - Splunk Installation",
-    "PROJECTS/SIEM Lab/SIEM Server/Splunk Set up.md",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Attacker - Kali Linux",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/Client - Windows 10",
-    "PROJECTS/SIEM Lab Using Splunk/Setup/SIEM Server - Ubuntu Linux",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients.md",
-    "COURSES/NETWORKING/Network Commands On Windows.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121180754.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121171957.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261119202741.png",
-    "IT NOTES/Linux/Ubuntu Linux/ubuntu-img-notes/Pasted image 20261119212342.png",
-    "IT NOTES/Linux/Ubuntu Linux/ubuntu-img-notes/Pasted image 20261119212500.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261119195633.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261113155716.png",
-    "Pasted image 20261112114558.png",
-    "Pasted image 20261112111000.png"
+    "IT NOTES/Linux/Ubuntu Linux/Other Notes.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/Phase 1 Reconnaissance and discovery",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Setup Instructions/Set Up Guide.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.4 Malware on a Linux Host.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.3 Processes and Forks.md",
+    "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk installation.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.2 Keeping the System Up to Date.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208152822.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.1 Installing and Running Applications on a Linux Host.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261204203809.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.6 Working with the Linux GUI",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.5 Linux File System",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.4 Basic Server Administration",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.3 Linux Servers and Clients",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.2 Working in the Linux Shell",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.1 Linux Basics",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261204205140.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208114032.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208113858.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208113846.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121180754.png"
   ]
 }

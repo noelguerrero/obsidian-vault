@@ -73,18 +73,18 @@ sudo -u splunk /opt/splunk/bin/splunk stop
 To start and stop splunk.
 
 ```
-sudo splunk /opt/splunk/bin/splunk start
+sudo /opt/splunk/bin/splunk start
 ```
 
 ```
-sudo splunk /opt/splunk/bin/splunk stop
+sudo /opt/splunk/bin/splunk stop
 ```
 
 ****
 To see the status of the splunk lunux user.
 
 ```
-sudo splunk /opt/splunk/bin/splunk status
+sudo /opt/splunk/bin/splunk status
 ```
 
 ---
