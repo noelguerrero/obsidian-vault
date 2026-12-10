@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/SIEM Lab Using Splunk/Activity Log.md",
+                "file": "IT NOTES/Linux/Ubuntu Linux/Tools/Lynis.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Activity Log"
+              "title": "Lynis"
             }
           },
           {
@@ -94,7 +94,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "babc8d1b83e605c8",
@@ -187,6 +188,12 @@
   },
   "active": "46422712bcafc027",
   "lastOpenFiles": [
+    "IT NOTES/Linux/Ubuntu Linux/Tools/chkrootkit.md",
+    "IT NOTES/Linux/Ubuntu Linux/Tools/Lynis.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.6 Piping Commands.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.5 Rootkit Check.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.4 Malware on a Linux Host.md",
+    "PROJECTS/SIEM Lab Using Splunk/Activity Log.md",
     "PROJECTS/SIEM Lab Using Splunk/Readme.md",
     "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk installation.md",
     "PROJECTS/SIEM Lab Using Splunk/Documents/Command Dictonary/Splunk Query.md",
@@ -212,15 +219,9 @@
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/File Directory Command.md",
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Network Command.md",
     "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/Terminal Commands.md",
-    "IT NOTES/Linux/Ubuntu Linux/Other Notes.md",
     "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/Phase 1 Reconnaissance and discovery",
-    "PROJECTS/SIEM Lab Using Splunk/Documents/Setup Instructions/Set Up Guide.md",
     "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.4 Malware on a Linux Host.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.3 Processes and Forks.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.2 Keeping the System Up to Date.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208152822.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.7 Working on a Linux Host/2.7.1 Installing and Running Applications on a Linux Host.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261204203809.png",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.6 Working with the Linux GUI",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.5 Linux File System",
