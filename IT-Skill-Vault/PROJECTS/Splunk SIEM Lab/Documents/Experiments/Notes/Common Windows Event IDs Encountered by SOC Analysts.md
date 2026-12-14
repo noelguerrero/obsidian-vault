@@ -36,34 +36,34 @@ Note: Some events require Active Directory or specific audit policies. They will
 
 Sysmon provides detailed endpoint telemetry, making it particularly useful for threat detection and investigation in Splunk.
 
-|Event ID|Event description|SOC investigation purpose|
-|---|---|---|
-|1|Process creation|Investigate executed commands and programs|
-|2|A process changed a file creation time|Detect possible timestomping|
-|3|Network connection|Investigate network connections|
-|4|Sysmon service state changed|Monitor Sysmon service activity|
-|5|Process terminated|Track process termination|
-|6|Driver loaded|Investigate suspicious drivers|
-|7|Image loaded|Monitor DLL loading|
-|8|CreateRemoteThread|Investigate possible process injection|
-|9|RawAccessRead|Detect raw disk access|
-|10|ProcessAccess|Investigate access to other processes|
-|11|FileCreate|Monitor file creation|
-|12|Registry object create/delete|Monitor registry modifications|
-|13|Registry value set|Detect registry-based persistence|
-|14|Registry key/value renamed|Track registry changes|
-|15|FileCreateStreamHash|Detect alternate data stream activity|
-|16|Sysmon configuration changed|Monitor logging configuration|
-|17|Pipe created|Investigate named pipe activity|
-|18|Pipe connected|Investigate inter-process communication|
-|19|WMI filter activity|Monitor WMI persistence|
-|20|WMI consumer activity|Monitor WMI persistence|
-|21|WMI consumer-to-filter binding|Monitor WMI persistence|
-|22|DNS query|Investigate DNS activity|
-|23|File deletion archived|Investigate file deletion|
-|24|Clipboard change|Monitor clipboard activity|
-|25|Process tampering|Investigate process manipulation|
-|26|File deletion detected|Monitor file deletion|
+| Event ID | Event description                      | SOC investigation purpose                  |
+| -------- | -------------------------------------- | ------------------------------------------ |
+| 1        | Process creation                       | Investigate executed commands and programs |
+| 2        | A process changed a file creation time | Detect possible timestomping               |
+| 3        | Network connection                     | Investigate network connections            |
+| 4        | Sysmon service state changed           | Monitor Sysmon service activity            |
+| 5        | Process terminated                     | Track process termination                  |
+| 6        | Driver loaded                          | Investigate suspicious drivers             |
+| 7        | Image loaded                           | Monitor DLL loading                        |
+| 8        | CreateRemoteThread                     | Investigate possible process injection     |
+| 9        | RawAccessRead                          | Detect raw disk access                     |
+| 10       | ProcessAccess                          | Investigate access to other processes      |
+| 11       | FileCreate                             | Monitor file creation                      |
+| 12       | Registry object create/delete          | Monitor registry modifications             |
+| 13       | Registry value set                     | Detect registry-based persistence          |
+| 14       | Registry key/value renamed             | Track registry changes                     |
+| 15       | FileCreateStreamHash                   | Detect alternate data stream activity      |
+| 16       | Sysmon configuration changed           | Monitor logging configuration              |
+| 17       | Pipe created                           | Investigate named pipe activity            |
+| 18       | Pipe connected                         | Investigate inter-process communication    |
+| 19       | WMI filter activity                    | Monitor WMI persistence                    |
+| 20       | WMI consumer activity                  | Monitor WMI persistence                    |
+| 21       | WMI consumer-to-filter binding         | Monitor WMI persistence                    |
+| 22       | DNS query                              | Investigate DNS activity                   |
+| 23       | File deletion archived                 | Investigate file deletion                  |
+| 24       | Clipboard change                       | Monitor clipboard activity                 |
+| 25       | Process tampering                      | Investigate process manipulation           |
+| 26       | File deletion detected                 | Monitor file deletion                      |
 
 ## **3. Windows System Event IDs**
 
