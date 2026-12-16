@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux/Problem and Troubleshoot.md",
+                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.7 Virtual Assistants.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Problem and Troubleshoot"
+              "title": "4.3.7 Virtual Assistants"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.6 Hotspot.md",
+                "file": "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.1 Android Versus IOS/4.1.1 Open Source versus Closed Source.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3.1.6 Hotspot"
+              "title": "4.1.1 Open Source versus Closed Source"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -95,8 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "babc8d1b83e605c8",
@@ -187,53 +185,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "98c77542320c2a18",
+  "active": "d35f50ed46b3a1ae",
   "lastOpenFiles": [
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.5 Airplane Mode.md",
+    "Pasted image 20261216203000.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216212916.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216212846.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216212749.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216212717.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216211700.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216211550.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216211341.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216211323.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216205722.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources/Pasted image 20261216205636.png",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.7 Virtual Assistants.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.4 Wi-Fi Calling.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.5 Mobile Payments.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.6 Virtual Private Network.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.3 GPS.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.2 Screen Calibration.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features/4.3.1 Screen Orientation.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.2 Mobile Touch Interface/4.2.2 iOS Home Screen Items.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.2 Mobile Touch Interface/4.2.1 Android Home Screen Items.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.1 Android Versus IOS/4.1.2 Application and Content Sources.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.1 Android Versus IOS/4.1.1 Open Source versus Closed Source.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/M4 Resources",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.4 Mobile Device Synchronization/3.4.3 Synchronization Connection Types.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.6 Mobile Device Software Security",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.5 Cloud-Enabled Services for Mobile Devices",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.4 Passcode Locks",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.3 Common Mobile Device Features",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.2 Mobile Touch Interface",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security/4.1 Android Versus IOS",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M4 Mobile Operating Systems and Security",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.4 Mobile Device Synchronization/3.4 resources",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.4 Mobile Device Synchronization/3.4.2 Enabling Synchronization.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.4 Mobile Device Synchronization/3.4.1 Types of Data to Synchronize.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.3 Email Configuration/3.3.4 Internet Email.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.3 Email Configuration/3.3.3 iOS Email Configuration.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.3 Email Configuration/3.3.2 Android Email Configuration.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.3 Email Configuration/3.3.1 Introduction to Email.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.2 Bluetooth/3.2.2 Bluetooth Pairing.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.2 Bluetooth/3.2 resources",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.2 Bluetooth/3.2.1 Bluetooth for Mobile Devices.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.6 Hotspot.md",
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.5 Airplane Mode.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.4 Cellular Communication Standards.md",
     "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3.1.2 Wi-Fi Manual Configuration.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3,1.1 Wireless Data Networks.md",
-    "COURSES/CLOUD COMPUTING/AWS CLOUD PRACTITIONER/Cloud Concepts Lesson 1.md",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.4 Mobile Device Synchronization",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.3 Email Configuration",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.2 Bluetooth",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity",
-    "IT NOTES/Linux/Ubuntu Linux/Tools/Nmap.md",
-    "IT NOTES/Linux/Ubuntu Linux/Tools/Lynis.md",
-    "IT NOTES/Linux/Ubuntu Linux/Terminal Commands/File Directory Command.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/Setup Guide.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux VM/Problem and Troubleshoot.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux VM/2 - Splunk Enterprise Installation and Set up.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux VM/1 - Ubuntu VM Set up.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/Client - Windows 10 VM/1- Windows 10 Client Setup.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux VM/3 -  Splunk SIEM Configuration.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/SIEM Server - Ubuntu Linux/SIEM Server Notes.md",
-    "PROJECTS/Splunk SIEM Lab/Readme.md",
-    "file:/home/noel/Documents/obsidian-vault/IT-Skill-Vault/PROJECTS/Splunk SIEM Lab/Documents/Setup Instructions/Set Up Guide.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments/1. Process Execution Monitoring.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments/3. PowerShell Activity Monitoring.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Command Dictonary/Splunk installation.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Command Dictonary/Splunk Query.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Command Dictonary/Useful Commands in the Splunk Universal Configuration.md",
-    "PROJECTS/SIEM Lab Using Splunk/Activity Log.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments/5. Suspicious Activity Investigation.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments/2. Failed Login Detection Using Splunk.md",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments/Notes",
-    "PROJECTS/Splunk SIEM Lab/Resources/experiment-image/Pasted image 20261208222740.png",
-    "PROJECTS/Splunk SIEM Lab/Resources/lab-Images/Pasted image 20261202123206.png",
-    "PROJECTS/Splunk SIEM Lab/Resources/experiment-image",
-    "PROJECTS/Splunk SIEM Lab/Resources/experiment-image/Pasted image 20261208203821.png",
-    "PROJECTS/SIEM Lab Using Splunk/Documents/Experiments/Phase 1 Reconnaissance and discovery",
-    "PROJECTS/Splunk SIEM Lab/Documents/Experiments",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208152822.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261204203809.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/2.6 Working with the Linux GUI",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261204205140.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208114032.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208113858.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261208113846.png",
-    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M2 Linux Overview/M2 img/Pasted image 20261121180754.png"
+    "COURSES/IT TECHNICIAN/CISCO OS BASICS/M3 Mobile Device Connectivity/3.1 Wireless and Cellular Data Network/3,1.1 Wireless Data Networks.md"
   ]
 }
